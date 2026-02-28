@@ -1,0 +1,127 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:34.31,0:00:36.31,Default,,0,0,0,,{\i1}[screaming]{\i0}
+Dialogue: 0,0:00:43.77,0:00:44.73,Default,,0,0,0,,{\i1}[sighs]{\i0}
+Dialogue: 0,0:00:44.81,0:00:45.94,Default,,0,0,0,,{\i1}-[screams]{\i0}\N{\i1}-[gunshots]{\i0}
+Dialogue: 0,0:00:47.02,0:00:50.85,Default,,0,0,0,,{\i1}-[crows cawing]{\i0}\N{\i1}-[dogs barking]{\i0}
+Dialogue: 0,0:00:53.85,0:00:54.73,Default,,0,0,0,,{\i1}Oh...{\i0}
+Dialogue: 0,0:00:55.02,0:00:57.02,Default,,0,0,0,,{\i1}Oh, man.{\i0}
+Dialogue: 0,0:00:58.19,0:01:00.07,Default,,0,0,0,,{\i1}[screams]{\i0}
+Dialogue: 0,0:01:01.06,0:01:02.81,Default,,0,0,0,,{\i1}-[gunshot]{\i0}\N{\i1}-[screams]{\i0}
+Dialogue: 0,0:01:02.89,0:01:04.14,Default,,0,0,0,,{\i1}[gun shot]{\i0}
+Dialogue: 0,0:01:08.06,0:01:10.52,Default,,0,0,0,,{\i1}[heavy panting]{\i0}
+Dialogue: 0,0:01:14.85,0:01:15.89,Default,,0,0,0,,{\i1}[window squeaks]{\i0}
+Dialogue: 0,0:01:28.94,0:01:29.77,Default,,0,0,0,,{\i1}What?{\i0}
+Dialogue: 0,0:01:31.60,0:01:33.60,Default,,0,0,0,,{\i1}[mechanical throbbing]{\i0}
+Dialogue: 0,0:02:02.31,0:02:03.52,Default,,0,0,0,,{\i1}[banging]{\i0}
+Dialogue: 0,0:02:07.14,0:02:08.22,Default,,0,0,0,,{\i1}[mechanical throbbing stops]{\i0}
+Dialogue: 0,0:02:09.19,0:02:11.11,Default,,0,0,0,,{\i1}Oh, fuck!{\i0}
+Dialogue: 0,0:02:11.94,0:02:12.98,Default,,0,0,0,,{\i1}[dialing number]{\i0}
+Dialogue: 0,0:02:14.31,0:02:16.44,Default,,0,0,0,,{\i1}[operator]{\i0}<span style="style2"> Emergency services. {\i0}\N<span style="style2">What's your emergency?{\i0}
+Dialogue: 0,0:02:16.52,0:02:19.10,Default,,0,0,0,,{\i1}Hello? I think I saw a murder.{\i0}
+Dialogue: 0,0:02:19.19,0:02:21.90,Default,,0,0,0,,{\i1}-Location, please.{\i0}\N<span style="style1">-I think the killer's after me.{\i0}
+Dialogue: 0,0:02:21.98,0:02:23.27,Default,,0,0,0,,{\i1}Right. Location, please.{\i0}
+Dialogue: 0,0:02:23.35,0:02:26.64,Default,,0,0,0,,{\i1}Yes, the hotel. Oh, fuck!{\i0}
+Dialogue: 0,0:02:27.52,0:02:31.06,Default,,0,0,0,,{\i1}The Blue Henderson. The Blue Harrington?{\i0}
+Dialogue: 0,0:02:31.14,0:02:32.52,Default,,0,0,0,,{\i1}The Blue Harrington?{\i0}
+Dialogue: 0,0:02:32.60,0:02:35.35,Default,,0,0,0,,{\i1}But, no, wait.{\i0}\N{\i1}It's the building right in front.{\i0}
+Dialogue: 0,0:02:35.44,0:02:38.48,Default,,0,0,0,,{\i1}He saw me from the window.{\i0}\N{\i1}I was in the hotel, he was not.{\i0}
+Dialogue: 0,0:02:38.56,0:02:39.85,Default,,0,0,0,,{\i1}-Second floor?{\i0}\N<span style="style2">-Ma'am?{\i0}
+Dialogue: 0,0:02:39.94,0:02:41.94,Default,,0,0,0,,{\i1}-No, third floor.{\i0}\N<span style="style2">-What's your name?{\i0}
+Dialogue: 0,0:02:42.69,0:02:44.82,Default,,0,0,0,,{\i1}-Just send someone.{\i0}\N<span style="style2">-Ma'am, we--{\i0}
+Dialogue: 0,0:02:45.69,0:02:48.19,Default,,0,0,0,,{\i1}-Shit! Okay.{\i0}\N{\i1}-[dialing number]{\i0}
+Dialogue: 0,0:02:48.52,0:02:50.73,Default,,0,0,0,,{\i1}[recording] {\i0}<span style="style2">You have reached{\i0}\N<span style="style2">the number of--{\i0}
+Dialogue: 0,0:02:50.81,0:02:53.44,Default,,0,0,0,,{\i1}[in Russian accent]{\i0}\N<span style="style2">Yeah, it's Vladimir. Leave a message.{\i0}
+Dialogue: 0,0:02:54.02,0:02:57.15,Default,,0,0,0,,{\i1}Vladimir, I'm on my way there.{\i0}\N{\i1}Please be there.{\i0}
+Dialogue: 0,0:02:58.14,0:02:59.27,Default,,0,0,0,,{\i1}Shit!{\i0}
+Dialogue: 0,0:02:59.77,0:03:00.90,Default,,0,0,0,,{\i1}[sighs deeply]{\i0}
+Dialogue: 0,0:03:01.69,0:03:02.52,Default,,0,0,0,,{\i1}Oh!{\i0}
+Dialogue: 0,0:03:03.56,0:03:04.60,Default,,0,0,0,,{\i1}Okay.{\i0}
+Dialogue: 0,0:03:10.06,0:03:11.06,Default,,0,0,0,,{\i1}Okay.{\i0}
+Dialogue: 0,0:03:16.94,0:03:19.23,Default,,0,0,0,,{\i1}[pounding dance music playing]{\i0}
+Dialogue: 0,0:03:37.77,0:03:40.85,Default,,0,0,0,,{\i1}About time you got here!{\i0}\N{\i1}What the fuck, bitch?{\i0}
+Dialogue: 0,0:03:40.94,0:03:41.94,Default,,0,0,0,,{\i1}Sorry, yeah.{\i0}
+Dialogue: 0,0:03:42.02,0:03:43.65,Default,,0,0,0,,{\i1}You are fucking {\i0}<span style="style2">late!{\i0}
+Dialogue: 0,0:03:43.73,0:03:45.61,Default,,0,0,0,,{\i1}You missed your show.{\i0}\N{\i1}I cannot believe you.{\i0}
+Dialogue: 0,0:03:45.69,0:03:47.52,Default,,0,0,0,,{\i1}-Yeah, I know. I just--{\i0}\N{\i1}-Just shut it.{\i0}
+Dialogue: 0,0:03:47.60,0:03:50.27,Default,,0,0,0,,{\i1}This is a fucking disaster!{\i0}\N{\i1}I mean, look at me.{\i0}
+Dialogue: 0,0:03:50.35,0:03:51.68,Default,,0,0,0,,{\i1}I just saw a murder.{\i0}
+Dialogue: 0,0:03:52.31,0:03:53.89,Default,,0,0,0,,{\i1}-Ew, gross!{\i0}\N{\i1}-Okay.{\i0}
+Dialogue: 0,0:03:53.98,0:03:56.11,Default,,0,0,0,,{\i1}I mean, you always have{\i0}\N{\i1}the most bizarre excuses.{\i0}
+Dialogue: 0,0:03:56.19,0:03:57.61,Default,,0,0,0,,{\i1}-Okay.{\i0}\N{\i1}-Just come in and get ready.{\i0}
+Dialogue: 0,0:03:57.69,0:04:01.15,Default,,0,0,0,,{\i1}Okay, I wanna dance. Fuck!{\i0}\N{\i1}But I need to see Vladimir.{\i0}
+Dialogue: 0,0:04:01.23,0:04:03.19,Default,,0,0,0,,{\i1}-Is he here?{\i0}\N{\i1}-Yeah, he's here.{\i0}
+Dialogue: 0,0:04:03.27,0:04:05.40,Default,,0,0,0,,{\i1}-Fuck! {\i0}\N{\i1}-Somewhere, I don't know.{\i0}
+Dialogue: 0,0:04:05.89,0:04:09.27,Default,,0,0,0,,{\i1}Oh! Hi. Hello, young man.{\i0}
+Dialogue: 0,0:04:09.35,0:04:11.56,Default,,0,0,0,,{\i1}-Are you a member?{\i0}\N{\i1}-No.{\i0}
+Dialogue: 0,0:04:11.64,0:04:16.22,Default,,0,0,0,,{\i1}Oh, you're not? It's okay. Don't worry.{\i0}\N{\i1}You wanna see some pussy?{\i0}
+Dialogue: 0,0:04:20.06,0:04:22.06,Default,,0,0,0,,{\i1}[pounding dance music continues]{\i0}
+Dialogue: 0,0:04:33.10,0:04:34.48,Default,,0,0,0,,{\i1}Make some room, bitches.{\i0}
+Dialogue: 0,0:04:41.69,0:04:44.44,Default,,0,0,0,,{\i1}May I have your attention,{\i0}\N{\i1}please, bitches?{\i0}
+Dialogue: 0,0:04:45.39,0:04:48.10,Default,,0,0,0,,{\i1}Because our next dancer is here.{\i0}
+Dialogue: 0,0:04:48.19,0:04:49.36,Default,,0,0,0,,{\i1}Finally, yeah.{\i0}
+Dialogue: 0,0:04:49.98,0:04:51.44,Default,,0,0,0,,{\i1}To arouse...{\i0}
+Dialogue: 0,0:04:52.60,0:04:54.23,Default,,0,0,0,,{\i1}[mic feedback]{\i0}
+Dialogue: 0,0:04:55.77,0:04:57.77,Default,,0,0,0,,{\i1}[industrial dance music plays]{\i0}
+Dialogue: 0,0:05:28.19,0:05:30.52,Default,,0,0,0,,{\i1}[heavy breathing]{\i0}
+Dialogue: 0,0:05:49.81,0:05:52.19,Default,,0,0,0,,{\i1}-[high-pitched ringing]{\i0}\N{\i1}-[music muted]{\i0}
+Dialogue: 0,0:06:02.02,0:06:02.94,Default,,0,0,0,,{\i1}[gasps]{\i0}
+Dialogue: 0,0:06:07.52,0:06:09.52,Default,,0,0,0,,{\i1}[panting]{\i0}
+Dialogue: 0,0:06:20.39,0:06:21.43,Default,,0,0,0,,{\i1}[yells] Vladimir!{\i0}
+Dialogue: 0,0:06:24.35,0:06:25.27,Default,,0,0,0,,{\i1}Vladimir.{\i0}
+Dialogue: 0,0:06:26.81,0:06:28.44,Default,,0,0,0,,{\i1}Hey...{\i0}
+Dialogue: 0,0:06:28.52,0:06:29.90,Default,,0,0,0,,{\i1}-[woman moaning]{\i0}\N{\i1}-[Vladimir laughs]{\i0}
+Dialogue: 0,0:06:30.19,0:06:32.15,Default,,0,0,0,,{\i1}Fuck. Vladimir?{\i0}
+Dialogue: 0,0:06:32.23,0:06:34.11,Default,,0,0,0,,{\i1}-What?{\i0}\N{\i1}-Shit!{\i0}
+Dialogue: 0,0:06:35.19,0:06:36.57,Default,,0,0,0,,{\i1}[Vladimir] Okay, stay.{\i0}
+Dialogue: 0,0:06:37.19,0:06:39.40,Default,,0,0,0,,{\i1}[panting heavily]{\i0}
+Dialogue: 0,0:06:48.52,0:06:49.44,Default,,0,0,0,,{\i1}[gasps]{\i0}
+Dialogue: 0,0:06:52.85,0:06:54.02,Default,,0,0,0,,{\i1}-[woman screams]{\i0}\N{\i1}-[man groans]{\i0}
+Dialogue: 0,0:06:54.14,0:06:55.10,Default,,0,0,0,,{\i1}Fuck!{\i0}
+Dialogue: 0,0:06:57.64,0:06:59.64,Default,,0,0,0,,{\i1}[wheezing]{\i0}
+Dialogue: 0,0:07:04.64,0:07:05.52,Default,,0,0,0,,{\i1}[woman] Aaah!{\i0}
+Dialogue: 0,0:07:13.27,0:07:15.19,Default,,0,0,0,,{\i1}-[man] Wait a second!{\i0}\N{\i1}-[woman screams]{\i0}
+Dialogue: 0,0:07:30.48,0:07:31.86,Default,,0,0,0,,{\i1}[man] Just fucking wait!{\i0}
+Dialogue: 0,0:07:31.94,0:07:32.90,Default,,0,0,0,,{\i1}[woman screams]{\i0}
+Dialogue: 0,0:07:33.14,0:07:35.14,Default,,0,0,0,,{\i1}[car horns honking]{\i0}
+Dialogue: 0,0:07:39.98,0:07:41.65,Default,,0,0,0,,{\i1}-[crows cawing]{\i0}\N{\i1}-[woman screams]{\i0}
+Dialogue: 0,0:07:43.77,0:07:45.77,Default,,0,0,0,,{\i1}[man] Hold on. Wait a second.{\i0}
+Dialogue: 0,0:07:45.85,0:07:47.10,Default,,0,0,0,,{\i1}Yeah. Fuck!{\i0}
+Dialogue: 0,0:07:50.23,0:07:52.02,Default,,0,0,0,,{\i1}Just wait a fucking minute!{\i0}
+Dialogue: 0,0:07:52.52,0:07:54.65,Default,,0,0,0,,{\i1}[woman screams]{\i0}
+Dialogue: 0,0:07:55.19,0:07:56.23,Default,,0,0,0,,{\i1}[man] Wait!{\i0}
+Dialogue: 0,0:08:01.85,0:08:04.06,Default,,0,0,0,,{\i1}[gasping and wheezing]{\i0}
+Dialogue: 0,0:08:34.69,0:08:37.86,Default,,0,0,0,,{\i1}[door squeaks open]{\i0}
+Dialogue: 0,0:08:39.56,0:08:41.10,Default,,0,0,0,,{\i1}[man coughs]{\i0}
+Dialogue: 0,0:08:42.23,0:08:43.23,Default,,0,0,0,,{\i1}[door closes loudly]{\i0}
+Dialogue: 0,0:08:51.56,0:08:53.56,Default,,0,0,0,,{\i1}[breathing heavily]{\i0}
+Dialogue: 0,0:09:05.60,0:09:07.60,Default,,0,0,0,,{\i1}[footsteps approaching]{\i0}
+Dialogue: 0,0:09:08.10,0:09:10.10,Default,,0,0,0,,{\i1}[loud breathing outside]{\i0}
+Dialogue: 0,0:09:15.14,0:09:16.72,Default,,0,0,0,,{\i1}[keys jangle]{\i0}
+Dialogue: 0,0:09:18.52,0:09:19.69,Default,,0,0,0,,{\i1}[lock clicks]{\i0}
+Dialogue: 0,0:09:29.10,0:09:31.77,Default,,0,0,0,,{\i1}-[object falls to floor]{\i0}\N{\i1}-Oh, hi.{\i0}
+Dialogue: 0,0:09:32.52,0:09:34.27,Default,,0,0,0,,{\i1}Hi. Let's just talk.{\i0}
+Dialogue: 0,0:09:34.69,0:09:36.27,Default,,0,0,0,,{\i1}-Just chill out.{\i0}\N{\i1}-[gun cocks]{\i0}
+Dialogue: 0,0:09:36.35,0:09:37.73,Default,,0,0,0,,{\i1}Oh, shit!{\i0}
+Dialogue: 0,0:09:42.10,0:09:43.27,Default,,0,0,0,,{\i1}[man] Let's just talk.{\i0}
+Dialogue: 0,0:09:46.31,0:09:47.81,Default,,0,0,0,,{\i1}[woman screams]{\i0}
+Dialogue: 0,0:09:48.23,0:09:50.06,Default,,0,0,0,,{\i1}[woman screams]{\i0}
+Dialogue: 0,0:09:50.89,0:09:52.89,Default,,0,0,0,,{\i1}-[man grunts]{\i0}\N{\i1}-[woman screams]{\i0}
+Dialogue: 0,0:09:53.73,0:09:54.77,Default,,0,0,0,,{\i1}[gunshot]{\i0}
+Dialogue: 0,0:09:54.85,0:09:56.85,Default,,0,0,0,,{\i1}-[woman screaming]{\i0}\N{\i1}-[man grunting]{\i0}
+Dialogue: 0,0:09:57.14,0:09:59.10,Default,,0,0,0,,{\i1}-[man] No!{\i0}\N{\i1}-[gun shots]{\i0}
+Dialogue: 0,0:09:59.19,0:10:00.27,Default,,0,0,0,,{\i1}[heavy thud]{\i0}
+Dialogue: 0,0:10:08.60,0:10:10.06,Default,,0,0,0,,{\i1}[woman breathing heavily]{\i0}
+Dialogue: 0,0:10:18.64,0:10:19.52,Default,,0,0,0,,{\i1}[window squeaks]{\i0}
+Dialogue: 0,0:10:24.06,0:10:26.19,Default,,0,0,0,,{\i1}[panicked breathing]{\i0}
